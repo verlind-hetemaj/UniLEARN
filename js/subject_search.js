@@ -1,75 +1,127 @@
+// Array of Subject Objects
+
+const subjects = [
+
+    {
+        code: "SSE",
+        name: "Software System Engineering",
+        description: "Explore software development, programming and system architecture.",
+        category: "software-engineering",
+        icon: "../images/icons/software_engineer.png",
+        link: "#"
+    },
+
+    {
+        code: "CE",
+        name: "Communication Engineering",
+        description: "Discover computer networks, telecommunications and communication systems.",
+        category: "communication-engineering",
+        icon: "../images/icons/network.png",
+        link: "#"
+    },
+
+    {
+        code: "DE",
+        name: "Data Engineering",
+        description: "Learn about databases, data processing and data management.",
+        category: "data-engineering",
+        icon: "../images/icons/data_engineering.png",
+        link: "#"
+    },
+
+    {
+        code: "WMP",
+        name: "Web & Mobile Programming",
+        description: "Explore web development, mobile applications and programming.",
+        category: "web-programming",
+        icon: "../images/icons/web_develop.png",
+        link: "#"
+    },
+
+    {
+        code: "CS",
+        name: "Cyber Security",
+        description: "Discover cybersecurity, network security and information protection.",
+        category: "cyber",
+        icon: "../images/icons/cyber-security.png",
+        link: "#"
+    },
+
+    {
+        code: "GM",
+        name: "Graphics and Multimedia",
+        description: "Explore graphic design, digital media and multimedia technologies.",
+        category: "graphics",
+        icon: "../images/icons/graphic_design.png",
+        link: "#"
+    }
+
+];
+
 
 // Marrja e elementeve HTML
+
+const subjectsGrid = document.getElementById("subjectsGrid");
 const searchInput = document.querySelector(".subject_search");
 const categoryFilter = document.getElementById("category");
-
-const subjectCards = document.querySelectorAll(".subject-card");
 const noResults = document.getElementById("noResults");
 
 
-// Funksioni për filtrimin e subjekteve
-function filterSubjects() {
+// Gjenerimi i kategorive nga array
 
-    // Vlera e Search Bar
-    const searchValue = searchInput.value.toLowerCase().trim();
+function renderCategories() {
 
-    // Kategoria e zgjedhur
-    const selectedCategory = categoryFilter.value;
+    subjects.forEach(subject => {
 
-    // Numri i subjekteve që përputhen
-    let visibleSubjects = 0;
+        const option = document.createElement("option");
 
+        option.value = subject.category;
+        option.textContent = `${subject.name.toUpperCase()} (${subject.code})`;
 
-    // Kontrollimi i secilit Subject Card
-    subjectCards.forEach(card => {
-
-        // Marrja e emrit, kodit dhe përshkrimit
-        const subjectName = card.querySelector("h3").textContent.toLowerCase();
-
-        const subjectCode = card.querySelector(".subject-code").textContent.toLowerCase();
-
-        const subjectDescription = card.querySelector("p").textContent.toLowerCase();
-
-
-        // Kontrollimi i Search Bar
-        const matchesSearch =
-            subjectName.includes(searchValue) ||
-            subjectCode.includes(searchValue) ||
-            subjectDescription.includes(searchValue);
-
-
-        // Lidhja e kategorive me Subject Cards
-        const categoryMap = {
-            "software-engineering": "sse",
-            "communication-engineering": "ce",
-            "data-engineering": "de",
-            "web-programming": "wmp",
-            "cyber": "cs",
-            "graphics": "gm"
-        };
-
-        const matchesCategory =
-            selectedCategory === "" ||
-            subjectCode === categoryMap[selectedCategory];
-
-
-        // Shfaqja ose fshehja e kartelave
-        if (matchesSearch && matchesCategory) {
-
-            card.style.display = "flex";
-            visibleSubjects++;
-
-        } else {
-
-            card.style.display = "none";
-
-        }
+        categoryFilter.appendChild(option);
 
     });
 
+}
 
-    // Kontrollimi nëse ekzistojnë rezultate
-    if (visibleSubjects === 0) {
+
+// Gjenerimi i Subject Cards
+
+function renderSubjects(subjectList) {
+
+    subjectsGrid.innerHTML = "";
+
+    subjectList.forEach(subject => {
+
+        const card = document.createElement("div");
+
+        card.classList.add("subject-card");
+
+        card.innerHTML = `
+
+            <div class="subject-icon">
+                <img src="${subject.icon}" alt="${subject.name}">
+            </div>
+
+            <span class="subject-code">${subject.code}</span>
+
+            <h3>${subject.name}</h3>
+
+            <p>${subject.description}</p>
+
+            <a href="${subject.link}">
+                Explore Subject <span>→</span>
+            </a>
+
+        `;
+
+        subjectsGrid.appendChild(card);
+
+    });
+
+    // Kontrollimi i rezultateve
+
+    if (subjectList.length === 0) {
 
         noResults.style.display = "block";
 
@@ -82,9 +134,51 @@ function filterSubjects() {
 }
 
 
-// Event Listener për Search Bar
+// Funksioni per Search dhe Category Filter
+
+function filterSubjects() {
+
+    const searchValue = searchInput.value.toLowerCase().trim();
+
+    const selectedCategory = categoryFilter.value;
+
+    const filteredSubjects = subjects.filter(subject => {
+
+        const matchesSearch =
+
+            subject.name.toLowerCase().includes(searchValue) ||
+
+            subject.code.toLowerCase().includes(searchValue) ||
+
+            subject.description.toLowerCase().includes(searchValue);
+
+
+        const matchesCategory =
+
+            selectedCategory === "" ||
+
+            subject.category === selectedCategory;
+
+
+        return matchesSearch && matchesCategory;
+
+    });
+
+
+    renderSubjects(filteredSubjects);
+
+}
+
+
+// Event Listeners
+
 searchInput.addEventListener("input", filterSubjects);
 
-
-// Event Listener për Category Filter
 categoryFilter.addEventListener("change", filterSubjects);
+
+
+// Inicializimi i faqes
+
+renderCategories();
+
+renderSubjects(subjects);

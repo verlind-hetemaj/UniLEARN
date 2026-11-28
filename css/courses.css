@@ -1,10 +1,10 @@
 #container_1{
-    margin-left: 80px;   
+    
    margin-top: 80px;
 }
 
 .subject_search{
-    width: 70%;
+    width: 60%;
     height: 50px;
     border-radius: 15px;
     border: 1px solid #2563EB;
@@ -71,8 +71,9 @@ border-color: #3b82f6;
 
 
 .subjects-container {
-    width: 92%;
+    width: 87%;
     margin: 50px auto;
+    margin-right: 120px;
 }
 
 .subjects-grid {
