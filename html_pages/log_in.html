@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../css/navigation.css">  
     <link rel="stylesheet" href="../css/log_in.css">
     <script src="../js/direction.js" defer></script>
+    <script src="../js/log_in.js" defer></script>
 </head>
 <body>
      <header>
@@ -50,7 +51,10 @@
 
       <div class="inputs">
         <label for="password">Password</label>
-        <input type="password" id="password" placeholder="********" required>
+        <div class="pw">
+          <input type="password" id="password" placeholder="********" required>
+          <button type="button" class="btn btn-ghost btn-sm" id="showPw" aria-pressed="false"><img src="../images/img/eye.png" alt=""></button>
+        </div>
       </div>
 
       <div class="form-options">
@@ -64,7 +68,7 @@
     </form>
 
     <p class="register">
-      Don't have an account? <a href="#">Register</a>
+      Don't have an account? <a href="../html_pages/sign_up.html">Register</a>
     </p>
   </div>
 </div>

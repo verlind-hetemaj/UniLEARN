@@ -63,6 +63,72 @@
 .inputs input:focus {
   border-color: #2563eb;
 }
+.pw{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#btn{
+  display:flex;
+  align-items:center;
+  gap:10px}
+
+:root{--bg:#03081d;
+    --bg2:#071029;
+    --card:#091128;
+    --blue:#2563eb;
+    --blue2:#3b82f6;
+    --blue3:#60a5fa;
+    --text:#fff;
+    --muted:#94a3b8;
+    --border:#1e2c4f;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(0,0,0,.35)
+  }
+
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  padding:10px 15px;
+  border-radius:10px;
+  border:1px solid var(--blue);
+  font:600 .95rem inherit;
+  font-family:inherit;
+  cursor:pointer;
+  color:#fff;
+  background:var(--blue);
+  text-decoration:none;
+  transition:background .2s,transform .2s,border-color .2s
+}
+
+.btn:hover{
+  background:#1d4ed8;
+  text-decoration:none;
+}
+.btn-ghost{
+  background:transparent;
+  border-color:var(--border);
+  color:#fff;
+  }
+.btn-ghost:hover{
+  background:var(--bg2);
+  border-color:var(--blue2);
+}
+.btn-sm{
+  padding:10px 10px;
+  font-size:.875rem;
+  margin-left: 10px;
+}
+.btn img{
+  height: 20px;
+  
+}
+  
+
 
 
 .form-options {
