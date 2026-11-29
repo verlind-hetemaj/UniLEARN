@@ -1,85 +1,113 @@
-#container_1{
-    
-   margin-top: 80px;
+
+/* ==============================
+   MAIN CONTAINER
+================================ */
+
+#container_1,
+.input_subject,
+.subjects-container {
+    width: 90%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
 }
 
-.subject_search{
-    width: 60%;
-    height: 50px;
-    border-radius: 15px;
-    border: 1px solid #2563EB;
-    background-color: #0C182E;
-    color: #ffffff;
-    margin-top: 5%;
-    margin-left: 80px;
-    padding-left: 1%;
-    font-size: 18px;
+/* Hero section */
+#container_1 {
+    margin-top: 80px;
 }
 
-.main-button{
+.main-button {
     width: 150px;
     height: 30px;
     border-radius: 15px;
     border: 1px solid #2563EB;
     background-color: #0C182E;
     color: #60A5FA;
+    cursor: pointer;
 }
-    
-.inputs-container {
-display: flex;
-gap: 12px;
 
+/* ==============================
+   SEARCH AND CATEGORY
+================================ */
+
+.input_subject {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.subject_search {
+    width: 60%;
+    height: 50px;
+    border-radius: 15px;
+    border: 1px solid #2563EB;
+    background-color: #0C182E;
+    color: #ffffff;
+    padding: 0 15px;
+    font-size: 18px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.subject_search::placeholder {
+    color: #91a3bd;
+}
+
+.subject_search:focus {
+    border-color: #60A5FA;
+}
+
+/* Category filter */
+.inputs-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .inputs {
-display: flex;
-flex-direction: column;
-gap: 5px;
-margin-top: 25%;
-border: 1px solid #2563EB;
- border-radius: 15px;
-margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 1px solid #2563EB;
+    border-radius: 15px;
 }
-
 
 .inputs select {
-width: 350px;
-height: 50px;
-padding: 0 12px;
-background-color: #0e1730;
-border: 1px solid rgba(255, 255, 255, 0.12);
-border-radius: 15px;
-color:  white;
-font-size: 15px;
-outline: none;
-
-}
-
-.input_subject{
-    display: flex;
-    align-items: center;
-    justify-content: start;
+    width: 300px;
+    height: 50px;
+    padding: 0 12px;
+    background-color: #0e1730;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+    box-sizing: border-box;
 }
 
 .inputs select:focus {
-border-color: #3b82f6;
+    border-color: #3b82f6;
 }
 
-
-
- 
-
+/* ==============================
+   SUBJECTS GRID
+================================ */
 
 .subjects-container {
-    width: 87%;
-    margin: 50px auto;
-    margin-right: 120px;
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
 
 .subjects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    width: 100%;
 }
 
 .subject-card {
@@ -90,6 +118,7 @@ border-color: #3b82f6;
     min-height: 230px;
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     transition: 0.3s ease;
 }
 
@@ -99,11 +128,10 @@ border-color: #3b82f6;
     box-shadow: 0 8px 25px rgba(0, 102, 255, 0.15);
 }
 
-.subject-icon img{
+.subject-icon img {
     width: 30px;
     height: 30px;
 }
-
 
 .subject-code {
     color: #3188ff;
@@ -138,23 +166,9 @@ border-color: #3b82f6;
     color: #ffffff;
 }
 
-
-
-@media (max-width: 900px) {
-    .subjects-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .subjects-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-
-
+/* ==============================
+   NO RESULTS
+================================ */
 
 .no-results {
     text-align: center;
@@ -163,6 +177,7 @@ border-color: #3b82f6;
     border-radius: 14px;
     padding: 45px 20px;
     margin-top: 25px;
+    box-sizing: border-box;
 }
 
 .no-results-icon {
@@ -180,4 +195,31 @@ border-color: #3b82f6;
     color: #91a3bd;
     font-size: 14px;
     line-height: 1.6;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+    .subjects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .input_subject {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .subject_search,
+    .inputs,
+    .inputs select {
+        width: 100%;
+    }
+
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
 }
