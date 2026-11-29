@@ -63,34 +63,19 @@ const books = [
     subjects: ["Introduction to Computer Animation", "3D Modelling and Rendering"],
     short: "How motion is represented, controlled and simulated in computer animation.",
     detail: "Explains keyframing, motion capture, kinematics, physically based simulation and facial animation algorithms.",
-    reason: "Fits Introduction to Computer Animation." },
-  // Common Computer Science books
-  { id: "b-com-1", spec: "COMMON", title: "Introduction to Algorithms", authors: ["Thomas H. Cormen", "Charles E. Leiserson", "Ronald L. Rivest", "Clifford Stein"], publisher: "MIT Press", edition: "4th Edition", year: 2022, isbn: null, level: "Advanced",
-    subjects: ["Introduction to Algorithms", "Algorithms and Data Structures"],
-    short: "The standard reference on algorithm design and analysis.",
-    detail: "Rigorous coverage of sorting, data structures, graph algorithms, dynamic programming and complexity.",
-    reason: "Reference for both algorithms subjects." },
-  { id: "b-com-2", spec: "COMMON", title: "Operating System Concepts", authors: ["Abraham Silberschatz", "Peter B. Galvin", "Greg Gagne"], publisher: "Wiley", edition: "10th Edition", year: 2018, isbn: null, level: "Intermediate",
-    subjects: ["Operating Systems"],
-    short: "Processes, memory, storage and security in modern operating systems.",
-    detail: "A widely used OS textbook covering process management, synchronization, memory, file systems and protection.",
-    reason: "Standard companion for Operating Systems." },
-  { id: "b-com-3", spec: "COMMON", title: "Database System Concepts", authors: ["Abraham Silberschatz", "Henry F. Korth", "S. Sudarshan"], publisher: "McGraw-Hill", edition: "7th Edition", year: 2019, isbn: null, level: "Intermediate",
-    subjects: ["Database Systems", "Data Modelling and Databases"],
-    short: "Relational model, SQL, database design and transaction processing.",
-    detail: "Covers the relational model, SQL, schema design, indexing, query processing and transactions.",
-    reason: "Standard companion for Database Systems." },
-  { id: "b-com-4", spec: "COMMON", title: "Artificial Intelligence: A Modern Approach", authors: ["Stuart Russell", "Peter Norvig"], publisher: "Pearson", edition: "4th Edition", year: 2020, isbn: null, level: "Advanced",
-    subjects: ["Fundamentals of Artificial Intelligence"],
-    short: "A comprehensive introduction to AI: search, knowledge, learning and agents.",
-    detail: "Surveys problem solving, logic, probabilistic reasoning, machine learning and the ethics of AI.",
-    reason: "Broad reference for Fundamentals of Artificial Intelligence." }
+    reason: "Fits Introduction to Computer Animation." }
+
 ];
 
 // Full names for the specialization codes
 const specNames = {
-  SSE: "Software System Engineering", CE: "Communication Engineering", WMP: "Web & Mobile Programming",
-  DE: "Data Engineering", CS: "Cyber Security", GM: "Graphics and Multimedia", COMMON: "Common Computer Science"
+  SSE: "Software System Engineering", 
+  CE: "Communication Engineering", 
+  WMP: "Web & Mobile Programming",
+  DE: "Data Engineering", 
+  CS: "Cyber Security", 
+  GM: "Graphics and Multimedia" 
+ 
 };
 
 /* ============ 2. PAGE ELEMENTS ============ */
