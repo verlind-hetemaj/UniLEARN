@@ -1,3 +1,10 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
 #main.wrap {
     width: 90%;
     max-width: 1400px;
@@ -25,5 +32,6 @@
     background-color: #0C182E;
     color: #60A5FA;
 }
+
 
 
