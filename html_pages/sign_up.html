@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../css/navigation.css">  
     <link rel="stylesheet" href="../css/sign_up.css">
     <script src="../js/direction.js" defer></script>
+    <script src="../js/pw_show.js" defer></script>
 </head>
 <body>
      <header>
@@ -94,11 +95,17 @@
         <div class="inputs-container">
           <div class="inputs">
             <label for="password">Password</label>
-            <input type="password" id="password" placeholder="********" required>
+             <div class="pw">
+               <input type="password" id="password" placeholder="********" required>
+                <button type="button" class="btn btn-ghost btn-sm" id="showPw" aria-pressed="false"><img src="../images/img/eye.png" alt=""></button>
+        </div>
           </div>
           <div class="inputs">
             <label for="confirm">Confirm Password</label>
+            <div class="pw">
             <input type="password" id="confirmPassword" placeholder="********" required>
+            <button type="button" class="btn btn-ghost btn-sm" id="showPw" aria-pressed="false"><img src="../images/img/eye.png" alt=""></button>
+            </div>    
           </div>
         </div>
 
