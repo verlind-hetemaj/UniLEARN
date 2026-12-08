@@ -27,18 +27,19 @@ height: 20px;
 
 
 .stats-row {
-width: 1280px;
+width: 1360px;
     margin: 77px 0 48px 80px;
+    gap: 32px;
     padding: 0;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 36px;
+    
 }
 
 .stat-box {
-width: 290px;
+width: 316px;
 height: 80px;
 background-color: #071029;
 border: 3px solid #162347;
@@ -70,7 +71,7 @@ font-family: Arial, sans-serif;
 }
 
 .home-section {
-   width: 1280px;
+   width: 1360px;
     margin: 48px 0 0 80px;
     padding: 0;
 }
@@ -85,24 +86,26 @@ font-family: Arial, sans-serif;
 }
 
 .home-cards-row {
-    width: 1280px;
+   width: 1360px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 36px;
+    align-items: stretch;
+    gap: 40px;
 }
 
 .course-card {
-    width: 402px;
+    width: 426px;
+    height: auto;
     background-color: #071029;
     border: 1px solid #162347;
     border-radius: 12px;
     padding: 22px;
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
     align-items: flex-start;
-    gap: 10px;
+    gap: 18px;
 }
 
 .course-icon-box {
@@ -147,6 +150,7 @@ font-family: Arial, sans-serif;
 
 .course-card-title {
     margin: 0;
+    margin-bottom: 4px;
     font-size: 20px;
     line-height: 28px;
     font-weight: bold;
@@ -155,9 +159,9 @@ font-family: Arial, sans-serif;
 }
 
 .outline-shelf-btn {
-   width: 358px;
+   width: 382px;
     height: 40px;
-    margin-top: 6px;
+    margin-top: 8px;
     border-radius: 8px;
     border: 1px solid #1e2f5c;
     background-color: #0b1530;
@@ -173,7 +177,9 @@ font-family: Arial, sans-serif;
 }
 
 .book-mini-card {
-   width: 402px;
+   width: 426px;
+   height: auto;
+    justify-content: flex-start;
     background-color: #071029;
     border: 1px solid #162347;
     border-radius: 12px;
@@ -181,15 +187,15 @@ font-family: Arial, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 16px;
+    gap: 20px;
 }
 
 .book-mini-top {
-   width: 366px;
+   width: 390px;
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
 }
 
 .book-mini-cover {
@@ -202,11 +208,11 @@ font-family: Arial, sans-serif;
 }
 
 .book-mini-info {
-  width: 280px;
+  width: 304px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 12px;
 }
 
 .book-mini-title {
@@ -219,7 +225,7 @@ font-family: Arial, sans-serif;
 }
 
 .solid-shelf-btn {
-   width: 366px;
+   width: 390px;
     height: 40px;
     border-radius: 8px;
     border: none;
@@ -229,6 +235,7 @@ font-family: Arial, sans-serif;
     font-weight: bold;
     font-family: Arial, sans-serif;
     cursor: pointer;
+    margin-top: 6px;
 }
 
 .solid-shelf-btn:hover {
@@ -239,4 +246,63 @@ font-family: Arial, sans-serif;
     height: 24px;
     object-fit: contain;
     display: block;
+}
+
+
+.shelf-cta-banner {
+    width: 1360px;
+    background-color: #071029;
+    border: 1px solid #162347;
+    border-left: 3px solid #2563eb;
+    border-radius: 12px;
+    padding: 22px 26px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.shelf-cta-text {
+    width: 1120px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.shelf-cta-title {
+    margin: 0;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.shelf-cta-desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 18px;
+    color: #94a3b8;
+    font-family: Arial, sans-serif;
+}
+
+.shelf-cta-btn {
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.shelf-cta-btn:hover {
+    background-color: #1d4ed8;
 }
