@@ -51,22 +51,21 @@ function showCover(box, book) {
   placeholder.textContent = book.title;
   box.append(placeholder);
 
-  // Real cover only when the book has a verified ISBN
-  if (book.isbn) {
+  
+  // Display the book cover if an image path exists
+if (book.image) {
     const image = document.createElement("img");
-    image.src = "https://covers.openlibrary.org/b/isbn/" + book.isbn + "-M.jpg?default=false";
+    image.src = book.image;
     image.alt = "Cover of " + book.title;
     image.loading = "lazy";
-    image.onload = () => placeholder.remove();
-    image.onerror = () => image.remove();
     box.append(image);
-  }
+}
 }
 
 /* ============ 4. THE CARD ============ */
 function makeCard(book) {
   const card = cardTemplate.content.firstElementChild.cloneNode(true);
-
+  
   showCover(card.querySelector(".cover"), book);
   card.querySelector(".badge-spec").textContent = book.spec === "COMMON" ? "Common CS" : book.spec;
   const levelBadge = card.querySelector(".badge-level");
