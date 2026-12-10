@@ -8,7 +8,7 @@ const subjects = [
         description: "Explore software development, programming and system architecture.",
         category: "software-engineering",
         icon: "../images/icons/software_engineer.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=SSE"
     },
 
     {
@@ -17,7 +17,7 @@ const subjects = [
         description: "Discover computer networks, telecommunications and communication systems.",
         category: "communication-engineering",
         icon: "../images/icons/network.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=CE"
     },
 
     {
@@ -26,7 +26,7 @@ const subjects = [
         description: "Learn about databases, data processing and data management.",
         category: "data-engineering",
         icon: "../images/icons/data_engineering.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=DE"
     },
 
     {
@@ -35,7 +35,7 @@ const subjects = [
         description: "Explore web development, mobile applications and programming.",
         category: "web-programming",
         icon: "../images/icons/web_develop.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=WMP"
     },
 
     {
@@ -44,7 +44,7 @@ const subjects = [
         description: "Discover cybersecurity, network security and information protection.",
         category: "cyber",
         icon: "../images/icons/cyber-security.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=CS"
     },
 
     {
@@ -53,13 +53,13 @@ const subjects = [
         description: "Explore graphic design, digital media and multimedia technologies.",
         category: "graphics",
         icon: "../images/icons/graphic_design.png",
-        link: "#"
+        link: "../html_pages/courses.html?code=GM"
     }
 
 ];
 
 
-// Marrja e elementeve HTML
+
 
 const subjectsGrid = document.getElementById("subjectsGrid");
 const searchInput = document.querySelector(".subject_search");
@@ -67,7 +67,7 @@ const categoryFilter = document.getElementById("category");
 const noResults = document.getElementById("noResults");
 
 
-// Gjenerimi i kategorive nga array
+
 
 function renderCategories() {
 
@@ -85,7 +85,7 @@ function renderCategories() {
 }
 
 
-// Gjenerimi i Subject Cards
+
 
 function renderSubjects(subjectList) {
 
@@ -119,7 +119,7 @@ function renderSubjects(subjectList) {
 
     });
 
-    // Kontrollimi i rezultateve
+    
 
     if (subjectList.length === 0) {
 
@@ -134,7 +134,7 @@ function renderSubjects(subjectList) {
 }
 
 
-// Funksioni per Search dhe Category Filter
+
 
 function filterSubjects() {
 
@@ -170,14 +170,14 @@ function filterSubjects() {
 }
 
 
-// Event Listeners
+
 
 searchInput.addEventListener("input", filterSubjects);
 
 categoryFilter.addEventListener("change", filterSubjects);
 
 
-// Inicializimi i faqes
+
 
 renderCategories();
 
