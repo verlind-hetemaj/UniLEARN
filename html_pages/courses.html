@@ -1,24 +1,19 @@
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>UniLEARN</title>
-
-    <link rel="icon" href="../images/img/logo (2).png" type="png">
-    <link rel="stylesheet" href="../css/navigation.css">
-    <link rel="stylesheet" href="../css/text.css">
+    <title>Document</title>
     <link rel="stylesheet" href="../css/courses.css">
+    <link rel="stylesheet" href="../css/navigation.css">
     <link rel="stylesheet" href="../css/footer.css">
-
+     <link rel="stylesheet" href="../css/text.css">
+    <script src="../js/courses.js" defer></script>
     <script src="../js/direction.js" defer></script>
-    <script src="../js/subject_search.js" defer></script>
+    
 </head>
-
 <body>
-
-    <header>
+     <header>
         <div class="logo_spot" onclick="backToHome()">
             <img src="../images/img/logo (2).png" alt="Logo" class="logo_kryesore">
             <h4>UniLEARN</h4>
@@ -27,6 +22,7 @@
         <nav id="navigation">
             <ul>
                 <li><a href="home.html">Home</a></li>
+                 <li><a href="subjects.html">Subjects</a></li>
                 <li><a href="courses.html">Courses</a></li>
                 <li><a href="books.html">Books</a></li>
                 <li><a href="shelf.html">My Shelf</a></li>
@@ -39,77 +35,44 @@
         </div>
     </header>
 
-    <main>
+ <main>
+    <div class="container">
+         <button class="main-button" id="subject-code">SSE</button>
+         <br>
+         <br>
+        <h1 class="main-text">
+    <span id="subject-title">Software System Engineering</span><br>
+    <span class="lower-text">Recommended Courses</span>
+</h1>
+     <p class="paragraph" id="subject-desc">Explore software development, programming, and system architecture. </p>
+</div>
+    </div>
 
-      
-        <section>
-            <div class="container" id="container_1">
+        <section class="details-section">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="loadSubject('sse', this)">Software Engineering</button>
+                <button class="tab-btn" onclick="loadSubject('ce', this)">Communication Eng.</button>
+                <button class="tab-btn" onclick="loadSubject('de', this)">Data Engineering</button>
+                <button class="tab-btn" onclick="loadSubject('wmp', this)">Web & Mobile</button>
+                <button class="tab-btn" onclick="loadSubject('cs', this)">Cyber Security</button>
+                <button class="tab-btn" onclick="loadSubject('gm', this)">Graphics & Multimedia</button>
+            </div>
 
-                <button class="main-button">Academic Courses</button>
+            <div class="video-grid" id="video-grid"></div>
+        </section>
 
-                <br><br>
-
-                <div class="tekst">
-                    <h1 class="main-text">
-                        Our Courses<br>
-                        <span class="lower-text">Explore our courses</span>
-                    </h1>
-
-                    <p class="paragraph">
-                        Find the right course, discover curated textbooks,and keep your entire academic journey structured and organized in one single shelf.</p>
+       
+        <div class="modal" id="video-modal">
+            <div class="modal-box">
+                <div class="modal-top">
+                    <h3 id="modal-title">Video Title</h3>
+                    <button class="close-btn" onclick="closeVideo()">✕</button>
                 </div>
-
+                <iframe id="youtube-player" src="" allowfullscreen></iframe>
             </div>
-        </section>
-
-    
-        <section>
-
-            <div class="input_subject">
-
-                <input
-                    type="text"
-                    name="search"
-                    class="subject_search"
-                    placeholder="Search subject..."
-                >
-
-                <div class="inputs-container">
-
-                    <div class="inputs">
-
-                        <select name="Category" id="category">
-                            <option value="">Categories</option>
-                        </select>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        
-        <section class="subjects-container">
-
-            <div class="subjects-grid" id="subjectsGrid">
-            </div>
-
-            <div class="no-results" id="noResults" style="display: none;">
-
-                <div class="no-results-icon">🔍</div>
-
-                <h3>No subjects found!</h3>
-
-                <p> We couldn't find any subjects matching your search.Try another keyword.</p>
-
-            </div>
-
-        </section>
-
-    </main>
-     <footer class="footer">
+        </div>
+ </main>
+    <footer class="footer">
     <div class="footer-wrap">
       <div class="footer-col">
         <h4>UniLEARN</h4>
@@ -133,13 +96,17 @@
 
       <div class="footer-col">
         <h4>Contact &amp; Social</h4>
-       <a href="mailto:support@unilearn.edu">support@unilearn.edu</a>
+        <a href="mailto:support@unilearn.edu">support@unilearn.edu</a>
         <p>Prishtina, Kosovo</p>
+        <div class="phone-list">
+        <a href="tel:044896731" class="phone-item">044-896-731 &amp;</a>
+        <a href="tel:045274711" class="phone-item">045-274-711</a>
+ </div>
         <div class="social-row">
-          <a href="#" class="social-btn">IG</a>
-          <a href="#" class="social-btn">GH</a>
           <a href="#" class="social-btn">IN</a>
-          <a href="#" class="social-btn">YT</a>
+          <a href="#" class="social-btn">FB</a>
+          <a href="#" class="social-btn">IG</a>
+         
         </div>
       </div>
     </div>
@@ -149,6 +116,6 @@
     </div>
   </footer>
 
-
+  
 </body>
 </html>
