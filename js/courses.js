@@ -100,10 +100,10 @@ function loadSubject(key, clickedBtn) {
             <div class="video-card">
                 <img src="https://img.youtube.com/vi/${video.id}/hqdefault.jpg" alt="${video.title}">
                 <div class="card-body">
-                    <span class="channel-info">${video.channel}</span>
+                    <span class="channel-info">${video.channel}</span> 
                     <h3>${video.title}</h3>
                     <div class="card-actions">
-                        <button class="watch-btn" onclick="openVideo('${video.id}', '${video.title}')">▶ Watch Video</button>
+                        <button class="watch-btn" onclick="openVideo('${video.id}', '${video.title}', '${video.desc}')">▶ Watch Video</button>
                         <button class="save-btn" onclick="saveCourse(this, '${video.title}')">+ Shelf</button>
                     </div>
                 </div>
@@ -112,10 +112,18 @@ function loadSubject(key, clickedBtn) {
     });
 }
 
-function openVideo(videoId, title) {
+function openVideo(videoId, title, desc) {
     document.getElementById("modal-title").textContent = title;
+    document.getElementById("modal-title").style.color = "#fcfcfc";
     document.getElementById("youtube-player").src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+    document.getElementById("youtube-player").style.width = "80%";
+    document.getElementById("youtube-player").style.height = "80%";
+    document.getElementById("youtube-player").style.borderRadius = "12px";
+    document.getElementById("youtube-player").style.alignItems = "center";
     document.getElementById("video-modal").style.display = "flex";
+    document.getElementById("modal-description").textContent = desc;
+    document.getElementById("modal-description").style.marginTop = "160px";
+    document.getElementById("modal-description").style.color = "#fcfcfc";
 }
 
 function closeVideo() {
