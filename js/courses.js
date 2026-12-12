@@ -9,7 +9,7 @@ const subjectsData = {
             { title: "Object Oriented Programming in Java", channel: "Programming with Mosh • 2h 30m", id: "pTB0EiLXUC8" },
             { title: "Git and GitHub for Beginners", channel: "freeCodeCamp • 1h 08m", id: "RGOj5yH7evk" },
             { title: "Design Patterns in Plain English", channel: "Mosh Hamedani • 12m", id: "tv-_1er1mWI" },
-            { title: "Agile & Scrum Crash Course", channel: "Traversy Media • 36m", id: "9TbtjoAg6zs" }
+            { title: "Agile Crash Course: Intro to Agile for Developers", channel: "Faraday Academy • 2h 03m", id: "xp5kbbEDPOE" }
         ]
     },
     ce: {
@@ -17,7 +17,7 @@ const subjectsData = {
         title: "Communication Engineering",
         desc: "Discover computer networks, telecommunications, and communication systems.",
         videos: [
-            { title: "Computer Networking Full Course", channel: "freeCodeCamp • 9h 24m", id: "IPvYjXCsTg8" },
+            { title: "Computer Networking Course - Network Engineering [CompTIA Network+ Exam Prep]", channel: "freeCodeCamp.org • 9h 24m", id: "qiQR5rTSshw" },
             { title: "OSI Model & TCP/IP Explained", channel: "NetworkChuck • 28m", id: "vv4y_uOneC0" },
             { title: "Wireless & Digital Communication", channel: "Neso Academy • 1h 45m", id: "zN8YNNHcaZc" },
             { title: "How the Internet Works in 5 Minutes", channel: "Aaron • 6m", id: "7_LPdttKXPc" },
@@ -34,7 +34,7 @@ const subjectsData = {
             { title: "Database Design & Normalization", channel: "Caleb Curry • 2h 10m", id: "ztHopE5Wnpc" },
             { title: "Data Engineering Roadmap & Pipelines", channel: "Seattle Data Guy • 35m", id: "qWru-b6m030" },
             { title: "SQL Joins Explained Clearly", channel: "Alex The Analyst • 16m", id: "9yeOJ0ZMUYw" },
-            { title: "Data Warehouse vs Data Lake", channel: "IBM Technology • 8m", id: "l8nL4c-2v2Y" },
+            { title: "Data Lake vs. Data Warehouse vs. Data Lakehouse: Which One to Choose?", channel: "IBM Technology • 7m", id: "PQFWQmL3fLY" },
             { title: "Python for Data Analysis Crash Course", channel: "freeCodeCamp • 4h 00m", id: "r-uOLxNrNk8" }
             
         ]
@@ -49,7 +49,7 @@ const subjectsData = {
             { title: "React Native Mobile App Crash Course", channel: "Traversy Media • 2h 05m", id: "0-S5a0eXPoc" },
             { title: "Flexbox & Grid CSS Complete Guide", channel: "Traversy Media • 48m", id: "3elGSZSWTbM" },
             { title: "Async JS, Promises & Fetch API", channel: "Web Dev Simplified • 25m", id: "DHvZLI7Db8E" },
-            { title: "Responsive Web Design Tutorial", channel: "Kevin Powell • 34m", id: "srvUrASNj0o" }
+            { title: "A Practical Guide to Responsive Web Design", channel: "Kevin Powell", id: "x4u1yp3Msao" },
         ]
     },
     cs: {
@@ -57,12 +57,12 @@ const subjectsData = {
         title: "Cyber Security",
         desc: "Discover cybersecurity, network defense, and information protection.",
         videos: [
-            { title: "Cyber Security Full Course", channel: "Edureka • 5h 10m", id: "nzZkzdqtR_E" },
+            { title: "Linux for Hackers // EP 1 (FREE Linux Course for Beginners)", channel: "NetworkChuck • 11m", id: "1hvVcEhcbLM" },
             { title: "Ethical Hacking in 12 Hours", channel: "The Cyber Mentor • 12h 00m", id: "3Kq1MIfTWCE" },
             { title: "Cryptography & Encryption Basics", channel: "Computerphile • 22m", id: "jhXCTbFnK8o" },
             { title: "How HTTPS, SSL & TLS Work", channel: "ByteByteGo • 9m", id: "T4Df5_cojAs" },
-            { title: "OWASP Top 10 Web Vulnerabilities", channel: "PwnFunction • 18m", id: "rWH9pHasScE" },
-            { title: "Linux Basics for Cybersecurity", channel: "NetworkChuck • 32m", id: "lZAo_RyrkSI" }
+            { title: "OWASP Top 10 Full Course - All 10 Web Vulnerabilities Explained for Beginners", channel: "High Level Cyber • 1h 44m", id: "k9o7AbjLDTs" },
+            { title: "Cyber Security Full Course [FREE] | Cybersecurity Tutorial 2026", channel: "Intellipaat • 8h 55m", id: "pg-13F7KXmU" },
         ]
     },
     gm: {
@@ -73,9 +73,9 @@ const subjectsData = {
             { title: "UI/UX Design Full Course", channel: "Envato Tuts+ • 3h 40m", id: "c9Wg6Cb_YlU" },
             { title: "Blender 3D Beginner Tutorial", channel: "Blender Guru • 1h 15m", id: "nIoXOplUvAw" },
             { title: "Computer Graphics Fundamentals", channel: "freeCodeCamp • 2h 50m", id: "uDqjIdI4bF4" },
-            { title: "Figma Crash Course for Beginners", channel: "DesignCourse • 42m", id: "FTlYsO8-55E" },
-            { title: "Color Theory for Designers", channel: "Flux Academy • 14m", id: "_2LLXUercWw" },
-            { title: "After Effects Motion Graphics Basics", channel: "SonduckFilm • 21m", id: "7i3o9c6X2lQ" }
+            { title: "Figma Tutorial for Beginners (13-min Crash Course!)", channel: "Flux Academy • 13m", id: "jQ1sfKIl50E" },
+            { title: "Everything You Must Know To Master Color", channel: "Flux Academy • 29m", id: "TwaWKfEkMRk" },
+            { title: "Learn Motion Graphics in Under 20 Minutes | After Effects Tutorial", channel: "SonduckFilm • 20m", id: "CxDsNJarbBY" },
         ]
     }
 };
