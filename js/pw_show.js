@@ -1,19 +1,44 @@
 
-const password = document.getElementById("password");
-const button = document.querySelector("#showPw button");
-const showPw = document.querySelector("#showPw img");
 
-    showPw.addEventListener("click" , function(){
+const password1 = document.getElementById("password");
+const button1 = document.getElementById("showPwLog");
 
-        if(password.type === "password"){
+
+const passwordS = document.getElementById("passwordS");
+const buttonS = document.getElementById("showPwSign");
+
+
+const passwordC = document.getElementById("confirmPassword");
+const buttonC = document.getElementById("showPwSignConfirm");
+
+function togglePasswordVisibility(passwordInput, button) {
+    const image = button.querySelector("img");
+    const password = passwordInput;
+    const buttonn = button;
+    
+
+     if(password.type === "password"){
             password.type = "text";
-            showPw.src = "../images/img/hide.png";
-            button.setAttribute("aria-pressed","true");
+            image.src = "../images/img/hide.png";
+            buttonn.setAttribute("aria-pressed","true");
         }
 
         else{
             password.type = "password";
-            showPw.src = "../images/img/eye.png";
-            button.setAttribute("aria-pressed","false");            
+            image.src = "../images/img/eye.png";
+            buttonn.setAttribute("aria-pressed","false");            
         }
-    });
+    }    
+
+if(password1 && button1){
+    button1.addEventListener("click", () =>  togglePasswordVisibility(password1, button1));
+}
+
+
+if(passwordS && buttonS){
+    buttonS.addEventListener("click", () =>  togglePasswordVisibility(passwordS, buttonS));
+}    
+
+if(passwordC && buttonC){
+    buttonC.addEventListener("click", () =>  togglePasswordVisibility(passwordC, buttonC));
+}    

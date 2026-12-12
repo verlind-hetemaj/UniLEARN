@@ -2,7 +2,17 @@ const firstName = document.getElementById("firstName");
 const lastName = document.getElementById("lastName");
 const username = document.getElementById("username");
 const email = document.getElementById("email");
-const password = document.getElementById("password");
+let password ="";
+password =getPasswordInput();
+
+function getPasswordInput() {
+    if(password === ""){
+        return document.getElementById("passwordS");
+    }
+else{
+    password = passwordS;
+}
+}
 const confirmPassword = document.getElementById("confirmPassword");
 const signUpForm = document.getElementById("signup-form");
 
