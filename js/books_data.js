@@ -152,7 +152,9 @@ const books = [
     subjects: ["Software System Design"],
     short: "A visual, beginner-friendly introduction to classic object-oriented design patterns.",
     detail: "Teaches patterns such as Strategy, Observer, Decorator and Factory through illustrated examples and exercises, with code that shows when and why to apply each pattern.",
-    reason: "A gentle first book for Design Patterns and Code Refactoring." },
+    reason: "A gentle first book for Design Patterns and Code Refactoring.",
+    image : "../images/libra/Head_First_Design_Patterns.png"
+  },
 
   { id: "b-ce-1", 
     spec: "CE", 
@@ -166,7 +168,9 @@ const books = [
     subjects: ["Computer Network II", "Computer Networks and Communication"],
     short: "Network concepts taught from the application layer down to the link layer.",
     detail: "Starts from familiar applications such as the web and email, then explains transport, network and link layers, with wireless networks and network security included.",
-    reason: "Covers the core protocol knowledge behind the networking subjects." },
+    reason: "Covers the core protocol knowledge behind the networking subjects.",
+    image: "../images/libra/Computer_Networking_A_Top_Down_Approach.jpg"
+  },
 
   { id: "b-ce-2", 
     spec: "CE", 
@@ -180,7 +184,9 @@ const books = [
     subjects: ["Computer Network II", "Computer Networks and Communication"],
     short: "A classic bottom-up textbook covering physical layer to applications.",
     detail: "A thorough reference on network design from the physical layer upward, including wireless and mobile networks, which fits the telecommunication topics of this specialization.",
-    reason: "Complements the top-down view with physical-layer and wireless detail." },
+    reason: "Complements the top-down view with physical-layer and wireless detail.",
+    image: "../images/libra/Computer_Networks.jpg"
+  },
 
   { id: "b-wmp-1", 
     spec: "WMP", 
@@ -194,7 +200,9 @@ const books = [
     subjects: ["Web Design and Development"],
     short: "A friendly start to HTML, CSS, images and responsive design.",
     detail: "Covers semantic HTML, CSS layout with Flexbox and Grid, responsive design and web graphics, with exercises that build up to complete pages.",
-    reason: "Matches the front-end topics of Web Design and Development." },
+    reason: "Matches the front-end topics of Web Design and Development.",
+    image: "../images/libra/Learning_Web_Design.jpg"
+  },
 
   { id: "b-wmp-2", 
     spec: "WMP", 
@@ -208,7 +216,9 @@ const books = [
     subjects: ["Server-Side Programming", "Web Design and Development"],
     short: "A modern, in-depth introduction to JavaScript and programming.",
     detail: "Moves from language basics to data structures, asynchronous programming, the browser DOM and Node.js, with project chapters.",
-    reason: "Builds the JavaScript foundation used across front-end and server-side work." },
+    reason: "Builds the JavaScript foundation used across front-end and server-side work.",
+    image: "../images/libra/Eloquent_JavaScript.jpg"
+  },
 
   { id: "b-de-1", 
     spec: "DE", 
@@ -217,12 +227,14 @@ const books = [
     publisher: "O'Reilly Media", 
     edition: null, 
     year: 2022, 
-    sbn: null, 
+    isbn: null, 
     level: "Intermediate",
     subjects: ["Data Processing Systems", "Fundamentals of Big Data Technologies"],
     short: "The data engineering lifecycle: ingestion, storage, transformation and serving.",
     detail: "Gives a technology-neutral view of how data systems are designed and operated, including architecture, orchestration, security and data management.",
-    reason: "Frames the whole Data Engineering specialization." },
+    reason: "Frames the whole Data Engineering specialization.",
+    image: "../images/libra/Fundamentals_of_Data_Engineering.jpg"
+  },
 
   { id: "b-de-2", 
     spec: "DE", 
@@ -236,7 +248,9 @@ const books = [
     subjects: ["Machine Learning Models", "Data Science and Visualisation with Python"],
     short: "Practical machine learning with Python, from classic models to neural networks.",
     detail: "Combines theory with code: end-to-end ML projects, model evaluation, and deep learning with Keras and TensorFlow.",
-    reason: "Hands-on companion for Machine Learning Models and the Python data course." },
+    reason: "Hands-on companion for Machine Learning Models and the Python data course.",
+    image: "../images/libra/Hands_On_Machine_Learning.jpg"
+  },
 
   { id: "b-cs-1", 
     spec: "CS", 
@@ -250,21 +264,10 @@ const books = [
     subjects: ["Cyber Security", "Infrastructure Security and Data Protection"],
     short: "A broad university textbook on security concepts, threats and defences.",
     detail: "Covers cryptographic tools, authentication, access control, software and system security, and management topics in one structured text.",
-    reason: "Core textbook coverage of the Cyber Security specialization." },
+    reason: "Core textbook coverage of the Cyber Security specialization.",
+    image: "../images/libra/Computer_Security_Principles_and_Practice.jpg"
+  },
 
-  { id: "b-cs-2", 
-    spec: "CS", 
-    title: "Security Engineering", 
-    authors: ["Ross Anderson"], 
-    publisher: "Wiley", 
-    edition: "3rd Edition", 
-    year: 2020, 
-    isbn: null, 
-    level: "Advanced",
-    subjects: ["Cyber Security","Introduction to Information Security"],
-    short: "A guide to building dependable systems, drawing on real-world failures.",
-    detail: "Examines why systems fail and how to design them to resist attack, covering human factors, economics, hardware, networks and privacy.",
-    reason: "A deeper, real-world perspective after the Stallings textbook." },
 
   { id: "b-gm-1", 
     spec: "GM", 
@@ -278,7 +281,9 @@ const books = [
     subjects: ["Computer Graphics Basics", "3D Modelling and Rendering"],
     short: "The standard introduction to the mathematics and algorithms of rendering.",
     detail: "Covers ray tracing, the graphics pipeline, transformations, shading, textures and curves, with the linear algebra needed.",
-    reason: "Supports Computer Graphics Basics and 3D Modelling and Rendering." },
+    reason: "Supports Computer Graphics Basics and 3D Modelling and Rendering.",
+    image: "../images/libra/Fundamentals_of_Computer_Graphics.jpg"
+  },
 
   { id: "b-gm-2", 
     spec: "GM", 
@@ -292,7 +297,155 @@ const books = [
     subjects: ["3D Modelling and Rendering"],
     short: "How motion is represented, controlled and simulated in computer animation.",
     detail: "Explains keyframing, motion capture, kinematics, physically based simulation and facial animation algorithms.",
-    reason: "Fits Introduction to Computer Animation." }
+    reason: "Fits Introduction to Computer Animation.",
+    image: "../images/libra/Computer_Animation_Algorithms_and_Techniques.jpg"
+  },
+
+
+  {
+    id: "b-sem3-algo-1",
+    spec: "SSE",
+    title: "Data Structures & Algorithms in Java",
+    authors: ["Robert Lafore"],
+    publisher: "SAMS",
+    edition: "2nd Edition",
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: ["Hyrje në Algoritme"],
+    short: "A practical guide to data structures and algorithms using Java.",
+    detail: "Covers fundamental data structures, sorting, searching and algorithm implementation in Java.",
+    reason: "Useful for understanding algorithms and their practical implementation.",
+    image: "../images/libra/algo2.jpg"
+  },
+  {
+    id: "b-sem3-algo-2",
+    spec: "SSE",
+    title: "Introduction to Algorithms",
+    authors: ["Thomas H. Cormen", "Charles E. Leiserson", "Ronald L. Rivest", "Clifford Stein"],
+    publisher: null,
+    edition: "3rd Edition",
+    year: null,
+    isbn: null,
+    level: "Advanced",
+    subjects: ["Hyrje në Algoritme"],
+    short: "A comprehensive textbook covering algorithm design and analysis.",
+    detail: "Explains algorithm design, sorting, searching, graph algorithms and computational complexity.",
+    reason: "Provides a strong theoretical foundation for algorithm analysis.",
+    image: "../images/libra/algo3.jpg"
+  },
+  {
+    id: "b-sem3-algo-3",
+    spec: "SSE",
+    title: "Algorithms",
+    authors: ["Robert Sedgewick", "Kevin Wayne"],
+    publisher: null,
+    edition: "4th Edition",
+    year: null,
+    isbn: null,
+    level: "Advanced",
+    subjects: ["Hyrje në Algoritme"],
+    short: "A comprehensive introduction to algorithms and their applications.",
+    detail: "Covers sorting, searching, graph processing and fundamental algorithmic techniques.",
+    reason: "Useful for studying algorithm implementation and performance.",
+    image: "../images/libra/ALGORIDHMS.JPG"
+  },
+  {
+    id: "b-sem3-db-1",
+    spec: "DE",
+    title: "Fundamentals of Database Systems",
+    authors: ["Ramez Elmasri", "Shamkant B. Navathe"],
+    publisher: null,
+    edition: "7th Edition",
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: ["Sistemet e Bazës së të Dhënave"],
+    short: "A comprehensive introduction to database systems.",
+    detail: "Covers database architecture, relational models, SQL, database design and normalization.",
+    reason: "A core reference for understanding database systems.",
+    image: "../images/libra/databaze.jpg"
+  },
+  {
+    id: "b-sem3-db-2",
+    spec: "DE",
+    title: "Practical SQL",
+    authors: ["Anthony DeBarros"],
+    publisher: null,
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Beginner",
+    subjects: ["Sistemet e Bazës së të Dhënave"],
+    short: "A practical introduction to SQL and working with data.",
+    detail: "Introduces SQL queries and practical techniques for retrieving and analyzing data.",
+    reason: "Provides additional practical SQL exercises.",
+    image: "../images/libra/db.jpg"
+  },
+  {
+    id: "b-sem3-web-1",
+    spec: "WMP",
+    title: "HTML & CSS: Design and Build Websites",
+    authors: ["Jon Duckett"],
+    publisher: null,
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Beginner",
+    subjects: ["Dizajni dhe Zhvillimi i Uebit"],
+    short: "A visual introduction to HTML and CSS.",
+    detail: "Explains HTML structure, CSS styling and the fundamentals of building websites.",
+    reason: "Suitable for learning frontend development fundamentals.",
+    image: "../images/libra/html.jpg"
+  },
+  {
+    id: "b-sem3-web-2",
+    spec: "WMP",
+    title: "JavaScript & jQuery",
+    authors: ["Jon Duckett"],
+    publisher: null,
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: ["Dizajni dhe Zhvillimi i Uebit"],
+    short: "A guide to interactive frontend web development.",
+    detail: "Covers JavaScript fundamentals, DOM manipulation, events and jQuery.",
+    reason: "Useful for developing interactive website functionality.",
+    image: "../images/libra/frontend.jpg"
+  },
+  {
+    id: "b-sem3-web-3",
+    spec: "WMP",
+    title: "Learning PHP, MySQL & JavaScript",
+    authors: ["Robin Nixon"],
+    publisher: "O'Reilly",
+    edition: "5th Edition",
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: ["Dizajni dhe Zhvillimi i Uebit"],
+    short: "A practical guide to full-stack web development.",
+    detail: "Covers PHP, MySQL, JavaScript and the development of dynamic web applications.",
+    reason: "Useful for understanding backend development and database integration.",
+    image: "../images/libra/backend.jpg"
+  },
+  {
+    id: "b-sem3-java-1",
+    spec: "SSE",
+    title: "Introduction to Java Programming and Data Structures",
+    authors: ["Y. Daniel Liang"],
+    publisher: "Pearson",
+    edition: "13th Edition",
+    year: null,
+    isbn: null,
+    level: "Beginner",
+    subjects: ["Shkenca Kompjuterike 2"],
+    short: "An introduction to Java programming and data structures.",
+    detail: "Covers Java programming fundamentals, object-oriented programming and data structures.",
+    reason: "Provides a structured introduction to Java programming.",
+    image: "../images/libra/shkenca2.jpg"
+  }
 
 ];
 
