@@ -36,6 +36,7 @@ const subjects = [
         category: "web-programming",
         icon: "../images/icons/web_develop.png",
         link: "../html_pages/courses.html?code=WMP"
+        
     },
 
     {
@@ -45,6 +46,8 @@ const subjects = [
         category: "cyber",
         icon: "../images/icons/cyber-security.png",
         link: "../html_pages/courses.html?code=CS"
+        
+
     },
 
     {
@@ -54,6 +57,7 @@ const subjects = [
         category: "graphics",
         icon: "../images/icons/graphic_design.png",
         link: "../html_pages/courses.html?code=GM"
+        
     }
 
 ];

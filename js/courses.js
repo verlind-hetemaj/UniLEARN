@@ -103,7 +103,7 @@ function loadSubject(key, clickedBtn) {
                     <span class="channel-info">${video.channel}</span> 
                     <h3>${video.title}</h3>
                     <div class="card-actions">
-                        <button class="watch-btn" onclick="openVideo('${video.id}', '${video.title}', '${video.desc}')">▶ Watch Video</button>
+                        <button class="watch-btn" onclick="openVideo('${video.id}', '${video.title}', '${subject.desc}')">▶ Watch Video</button>
                         <button class="save-btn" onclick="saveCourse(this, '${video.title}')">+ Shelf</button>
                     </div>
                 </div>
@@ -122,7 +122,7 @@ function openVideo(videoId, title, desc) {
     document.getElementById("youtube-player").style.alignItems = "center";
     document.getElementById("video-modal").style.display = "flex";
     document.getElementById("modal-description").textContent = desc;
-    document.getElementById("modal-description").style.marginTop = "160px";
+    document.getElementById("modal-description").style.marginTop = "16px";
     document.getElementById("modal-description").style.color = "#fcfcfc";
 }
 
@@ -143,5 +143,6 @@ function saveCourse(btn, title) {
 }
 
 const params = new URLSearchParams(window.location.search);
-const initialSubject = params.get("subject") || "sse";
-loadSubject(initialSubject);
+const initialSubject = params.get("code")?.toLowerCase() || "sse";
+const clickedBtn = document.getElementById(initialSubject);
+loadSubject(initialSubject, clickedBtn);

@@ -50,12 +50,12 @@
 
         <section class="details-section">
             <div class="tabs">
-                <button class="tab-btn active" onclick="loadSubject('sse', this)">Software Engineering</button>
-                <button class="tab-btn" onclick="loadSubject('ce', this)">Communication Eng.</button>
-                <button class="tab-btn" onclick="loadSubject('de', this)">Data Engineering</button>
-                <button class="tab-btn" onclick="loadSubject('wmp', this)">Web & Mobile</button>
-                <button class="tab-btn" onclick="loadSubject('cs', this)">Cyber Security</button>
-                <button class="tab-btn" onclick="loadSubject('gm', this)">Graphics & Multimedia</button>
+                <button class="tab-btn active" id="sse" onclick="loadSubject('sse', this)">Software Engineering</button>
+                <button class="tab-btn" id="ce" onclick="loadSubject('ce', this)">Communication Eng.</button>
+                <button class="tab-btn" id="de" onclick="loadSubject('de', this)">Data Engineering</button>
+                <button class="tab-btn" id="wmp" onclick="loadSubject('wmp', this)">Web & Mobile</button>
+                <button class="tab-btn" id="cs" onclick="loadSubject('cs', this)">Cyber Security</button>
+                <button class="tab-btn" id="gm" onclick="loadSubject('gm', this)">Graphics & Multimedia</button>
             </div>
 
             <div class="video-grid" id="video-grid"></div>
@@ -69,8 +69,10 @@
                     <button class="close-btn" onclick="closeVideo()">✕</button>
                 </div>
                 <iframe id="youtube-player" src="" allowfullscreen></iframe>
+                <h4 id="modal-description">Video Description</h4>
             </div>
         </div>
+
  </main>
     <footer class="footer">
     <div class="footer-wrap">
