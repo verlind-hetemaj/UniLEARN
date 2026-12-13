@@ -322,3 +322,136 @@ font-family: Arial, sans-serif;
     border-color: #2563eb;
     box-shadow: 0 0 18px rgba(37, 99, 235, 0.35), 0 10px 24px rgba(0, 0, 0, 0.45);
 }
+
+.hero-slider {
+    position: relative;
+    width: 660px;
+    height: 295px;
+    margin-left: 780px;
+    margin-top: -275px;
+    background-color: #071029;
+    border: 1px solid #162347;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.hero-slider:hover {
+    border-color: #2563eb;
+}
+
+.slider-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.45s ease;
+}
+
+.slide {
+    position: relative;
+    min-width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slide-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(3, 8, 29, 0.92) 0%, rgba(3, 8, 29, 0.3) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 22px 24px 44px 24px;
+    gap: 6px;
+}
+
+.slide-tag {
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: rgba(37, 99, 235, 0.25);
+    border: 1px solid #2563eb;
+    color: #93c5fd;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.slide-title {
+    margin: 0;
+    font-size: 21px;
+    line-height: 26px;
+    font-weight: bold;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.slide-desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 18px;
+    color: #cbd5e1;
+    font-family: Arial, sans-serif;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #1e2f5c;
+    background-color: rgba(7, 16, 41, 0.85);
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.slider-btn:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.prev-btn {
+    left: 12px;
+}
+
+.next-btn {
+    right: 12px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 14px;
+    right: 22px;
+    display: flex;
+    gap: 8px;
+    z-index: 2;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(148, 163, 184, 0.45);
+    cursor: pointer;
+    padding: 0;
+}
+
+.dot.active {
+    width: 22px;
+    border-radius: 999px;
+    background-color: #2563eb;
+}
