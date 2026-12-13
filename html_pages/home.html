@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/navigation.css">  
     <link rel="stylesheet" href="../css/home.css">
     <link rel="stylesheet" href="../css/text.css">
+    <script src="../js/home.js" defer></script>
     <link rel="stylesheet" href="../css/footer.css">
     <script src="../js/direction.js" defer></script>
     
@@ -54,6 +55,57 @@
      <p class="paragraph">Find the right course, discover curated textbooks, and keep your entire academic journey structured and organized in one single shelf. </p>
 </div>
     </div>
+
+    <div class="hero-slider" id="homeSlider">
+    <div class="slider-track" id="sliderTrack">
+        <div class="slide">
+             <img src="../images/img/coding.png" alt="Coding and Programming">
+            <div class="slide-overlay">
+                <span class="slide-tag">01 • ACADEMIC PLATFORM</span>
+                <h3 class="slide-title">Structured Learning Across Every Semester</h3>
+                <p class="slide-desc">Access organized courses, lectures, and study materials in one clean workspace.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+           <img src="../images/img/books.jpg" alt="Books">
+            <div class="slide-overlay">
+                <span class="slide-tag">02 • ACADEMIC LIBRARY</span>
+                <h3 class="slide-title">University Textbooks & Reference Books</h3>
+                <p class="slide-desc">Browse core academic books and keep essential reading within easy reach.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+          <img src="../images/img/study.jpg" alt="studying">
+            <div class="slide-overlay">
+                <span class="slide-tag">03 • FREE STUDENT ACCESS</span>
+                <h3 class="slide-title">Learn at Your Own Pace, Anytime</h3>
+                <p class="slide-desc">Switch between lessons, books, and notes smoothly whenever you study.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="../images/img/myshelf.png" alt="Shelf">
+            <div class="slide-overlay">
+                <span class="slide-tag">04 • SMART LEARNING</span>
+                <h3 class="slide-title">Build Your Personal Academic Shelf</h3>
+                <p class="slide-desc">Save important courses and resources so your semester stays organized.</p>
+            </div>
+        </div>
+    </div>
+
+    <button type="button" class="slider-btn prev-btn" onclick="moveSlide(-1)" aria-label="Previous slide">‹</button>
+    <button type="button" class="slider-btn next-btn" onclick="moveSlide(1)" aria-label="Next slide">›</button>
+
+    <div class="slider-dots" id="sliderDots">
+        <button type="button" class="dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+        <button type="button" class="dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+        <button type="button" class="dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+        <button type="button" class="dot" onclick="goToSlide(3)" aria-label="Slide 4"></button>
+    </div>
+</div>
+    
     <section class="stats-row">
   <div class="stat-box">
     <strong class="stat-number">24+</strong>
