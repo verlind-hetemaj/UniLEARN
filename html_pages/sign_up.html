@@ -9,8 +9,9 @@
     <link rel="stylesheet" href="../css/sign_up.css">
     <link rel="stylesheet" href="../css/mini_footer.css">
     <script src="../js/sign_up_validation.js" defer></script>
-  
+    <script src="../js/terms_window.js" defer></script>
     <script src="../js/direction.js" defer></script>
+    <link rel="stylesheet" href="../css/terms_window.css">
     <script src="../js/pw_show.js" defer></script>
 </head>
 <body>
@@ -122,7 +123,7 @@
         <div class="terms">
         <input type="checkbox" id="terms" required>
         <label for="terms">I agree to the</label>
-        <a href="terms.html">Terms and Conditions</a>
+        <a href="terms.html" id="openTerms">Terms and Conditions</a>
         </div>
 
         <button type="submit" class="submit">Sign Up</button>
@@ -151,4 +152,21 @@
 
 
 </body>
+
+<div class="terms-modal" id="termsModal">
+
+    <div class="terms-window">
+
+        <button type="button" class="close-terms" id="closeTerms">
+            &times;
+        </button>
+
+        <iframe src="terms.html" title="Terms and Conditions"></iframe>
+
+    </div>
+
+</div>
+
+
+
 </html>
