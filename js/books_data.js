@@ -1,6 +1,121 @@
 
 const books = [
   
+
+{
+    id: "b-cs-cryptography-1",
+    spec: "CS",
+    title: "An Introduction to Cryptography and Network Security",
+    authors: ["B. Wyvill"],
+    publisher: null,
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: [
+        "Cyber Security",
+        "Cryptography",
+        "Network Security"
+    ],
+    short: "An introduction to cryptography and network security.",
+    detail: "Introduces the topics of cryptography and network security, as identified by the book title.",
+    reason: "Relevant to the Cyber Security specialization, particularly cryptography and network security topics.",
+    image: "../images/libra/Cryptography.jpeg"
+  },
+
+  {
+    id: "b-cs-iot-1",
+    spec: "CS",
+    title: "Internet of Things (IoT)",
+    authors: [
+        "Dr. Kamal Upreti",
+        "Mohammad Shabbir Alam",
+        "Rituraj Jain",
+        "Mohammad Shahanawaz Nasir"
+    ],
+    publisher: "Innovative International Publication",
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: [
+        "Internet of Things",
+        "Computer Networks",
+        "Embedded Systems",
+        "Cyber Security",
+        "Network Security"
+    ],
+    short: "An introduction to the Internet of Things and connected smart technologies.",
+    detail: "Explores the Internet of Things (IoT), focusing on connected devices, communication networks, embedded systems, and security concepts.",
+    reason: "Relevant to students interested in IoT technologies, computer networking, embedded systems, and cybersecurity.",
+    image: "../images/libra/IOT.jpeg"
+},
+
+  {
+    id: "b-wmp-mobile-1",
+    spec: "WMP",
+    title: "Mastering Mobile Application Development",
+    authors: [
+        "Jonathan Engelsma",
+        "Hans Dulimarta"
+    ],
+    publisher: null,
+    edition: "Second Edition",
+    year: null,
+    isbn: null,
+    level: "Intermediate",
+    subjects: [
+        "Web Design and Development"
+    ],
+    short: "A guide to learning iOS and Android application development side by side.",
+    detail: "Covers mobile application development for both iOS and Android, introducing technologies and programming languages such as Swift and Kotlin.",
+    reason: "Relevant to students interested in mobile application development, iOS, Android, Swift and Kotlin.",
+    image: "../images/libra/Mobile_Application.jpeg"
+},
+
+  {
+    id: "b-de-ml-1",
+    spec: "DE",
+    title: "Machine Learning for Beginners",
+    authors: [
+        "Chris Sebastian"
+    ],
+    publisher: null,
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Beginner",
+    subjects: [
+        "Machine Learning Models",
+        "Data Science and Visualisation with Python"
+    ],
+    short: "An introductory guide to machine learning and artificial intelligence.",
+    detail: "Introduces fundamental concepts of machine learning and artificial intelligence, providing an accessible starting point for understanding intelligent systems and learning from data.",
+    reason: "Relevant to students interested in machine learning, artificial intelligence and data science.",
+    image: "../images/libra/Machine_Learning.jpeg"
+},
+
+  {
+    id: "b-gm-game-1",
+    spec: "GM",
+    title: "Beginner's Guide to Game Development",
+    authors: [],
+    publisher: "Punky Publishing",
+    edition: null,
+    year: null,
+    isbn: null,
+    level: "Beginner",
+    subjects: [
+        "Computer Graphics Basics",
+        "3D Modelling and Rendering",
+        "Introduction to Computer Animation"
+    ],
+    short: "An introduction to game development and video game design principles.",
+    detail: "Introduces programming concepts and video game design principles using popular game development engines such as Unity, Unreal Engine and Godot.",
+    reason: "Relevant to students interested in game development, computer graphics, 3D modelling and interactive multimedia applications.",
+    image: "../images/libra/Game.jpeg"
+},
+
   {
     id: "b-cs-1",
     spec: "CS",
