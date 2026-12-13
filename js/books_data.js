@@ -1,10 +1,6 @@
-/* books_data.js - the book list and the specialization names.
- * Shared by books.html and shelf.html, so the data lives in ONE place.
- * Unknown details are null and show as "To be verified". Never invent an ISBN.
- */
 
-/* ============ BOOK DATA ============ */
 const books = [
+  
   {
     id: "b-cs-1",
     spec: "CS",
@@ -449,7 +445,7 @@ const books = [
 
 ];
 
-// Full names for the specialization codes
+
 const specNames = {
   SSE: "Software System Engineering", 
   CE: "Communication Engineering", 

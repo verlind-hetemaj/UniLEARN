@@ -1,6 +1,4 @@
-/* books.css - styles for the Books page (the header/nav is NOT styled here) */
 
-/* ---------- Colors ---------- */
 :root {
   --dark: #03081d;
   --card: #091128;
@@ -12,7 +10,7 @@
   --gray: #94a3b8;
 }
 
-/* ---------- Basic rules (only inside <main> and the modal, so the header stays untouched) ---------- */
+
 #main.wrap {
     width: 90%;
     max-width: 1400px;
@@ -32,7 +30,7 @@ main, dialog {
 main span, dialog span { 
     margin-right: 0; 
 }  
-    /* navigation.css adds a big margin to every span */
+    
 main a, dialog a { 
     color: var(--light-blue); 
 }
@@ -77,7 +75,7 @@ main :focus-visible, dialog :focus-visible {
     top: 8px; 
 }
 
-/* ---------- Title section ---------- */
+
 .hero { 
     padding: 60px 0 20px; 
 }
@@ -101,7 +99,7 @@ main :focus-visible, dialog :focus-visible {
   font-size: 0.85rem;
 }
 
-/* ---------- Search and filters ---------- */
+
 .filter-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -140,7 +138,7 @@ main :focus-visible, dialog :focus-visible {
     font-size: 0.9rem; 
 }
 
-/* ---------- Buttons ---------- */
+
 .btn {
   padding: 10px 18px; 
   border-radius: 10px; 
@@ -170,7 +168,7 @@ main :focus-visible, dialog :focus-visible {
     font-size: 0.85rem; 
 }
 
-/* ---------- Book cards ---------- */
+
 
 
 .book-grid {
@@ -208,7 +206,7 @@ main :focus-visible, dialog :focus-visible {
 }
 .book-short {
   font-size: 0.875rem;
-  display: -webkit-box;          /* show only 3 lines of text */
+  display: -webkit-box;         
   -webkit-line-clamp: 3;
   line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -222,7 +220,7 @@ main :focus-visible, dialog :focus-visible {
     padding-top: 10px; 
 }
 
-/* Book cover: always 2:3 */
+
 .cover { 
     position: relative; 
     aspect-ratio: 2 / 3; 
@@ -255,7 +253,7 @@ main :focus-visible, dialog :focus-visible {
     color: var(--gray); 
 }
 
-/* Badges (specialization and difficulty) */
+
 .badges { 
     display: flex; 
     flex-wrap: wrap; 
@@ -287,7 +285,7 @@ main :focus-visible, dialog :focus-visible {
     color: #fca5a5;
 }
 
-/* ---------- Empty message ---------- */
+
 .empty-state { 
     text-align: center; 
     padding: 40px 16px; 
@@ -307,7 +305,7 @@ main :focus-visible, dialog :focus-visible {
 }
 
 
-/* ---------- Details window (modal) ---------- */
+
 dialog {
   margin: auto; 
   width: min(720px, calc(100% - 24px)); 
@@ -358,7 +356,7 @@ dialog::backdrop {
     font-size: 0.9rem;
 }
 
-/* ---------- Small screens ---------- */
+
 @media (max-width: 600px) {
   .field-search { 
     grid-column: auto; 
@@ -379,5 +377,5 @@ dialog::backdrop {
 }
 }
 
-/* Turn off animations for people who ask for it */
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

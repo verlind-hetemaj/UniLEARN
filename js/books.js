@@ -1,9 +1,5 @@
-/* books.js - the Books page: search, filters, sorting and showing the cards.
- * The book data is in books_data.js, the shelf storage in shelf_storage.js,
- * and the card, cover, save button and details window in book_card.js.
- */
 
-/* ============ 1. PAGE ELEMENTS ============ */
+
 const form = document.getElementById("filterForm");
 const searchInput = document.getElementById("searchInput");
 const specSelect = document.getElementById("specFilter");
@@ -17,11 +13,11 @@ const grid = document.getElementById("bookGrid");
 const countText = document.getElementById("resultCount");
 const emptyBox = document.getElementById("emptyState");
 
-/* ============ 2. FILTER AND SORT ============ */
+
 function getVisibleBooks() {
   const searchText = searchInput.value.trim().toLowerCase();
 
-  // A book is shown only if it passes ALL four checks at the same time
+ 
   const result = books.filter(book => {
     const matchesSearch =
       book.title.toLowerCase().includes(searchText) ||
@@ -32,7 +28,7 @@ function getVisibleBooks() {
     return matchesSearch && matchesSpec && matchesSubject && matchesLevel;
   });
 
-  // Sorting (books with an unknown year always go last)
+ 
   const sortBy = sortSelect.value;
   if (sortBy === "title-asc") result.sort((a, b) => a.title.localeCompare(b.title));
   if (sortBy === "title-desc") result.sort((a, b) => b.title.localeCompare(a.title));
@@ -42,7 +38,7 @@ function getVisibleBooks() {
   return result;
 }
 
-/* ============ 3. SHOW THE CARDS ============ */
+
 function showBooks() {
   const visibleBooks = getVisibleBooks();
 
@@ -50,18 +46,18 @@ function showBooks() {
   visibleBooks.forEach(book => grid.append(makeCard(book)));
 
   countText.textContent = "Showing " + visibleBooks.length + " of " + books.length + " books";
-  emptyBox.hidden = visibleBooks.length > 0;      // show the message only when nothing matches
+  emptyBox.hidden = visibleBooks.length > 0;    
 }
 
 function clearFilters() {
-  form.reset();          // puts every field back to its start value
+  form.reset();           
   showBooks();
   searchInput.focus();
 }
 
-/* ============ 4. START THE PAGE ============ */
 
-// Fill the subject dropdown with every subject used by the books (no repeats, A-Z)
+
+
 const allSubjects = [...new Set(books.flatMap(book => book.subjects))].sort();
 allSubjects.forEach(subject => {
   const option = document.createElement("option");
@@ -70,7 +66,7 @@ allSubjects.forEach(subject => {
   subjectSelect.append(option);
 });
 
-// Search updates while typing; dropdowns update when changed
+
 searchInput.addEventListener("input", showBooks);
 specSelect.addEventListener("change", showBooks);
 subjectSelect.addEventListener("change", showBooks);
@@ -79,9 +75,8 @@ sortSelect.addEventListener("change", showBooks);
 
 clearButton.addEventListener("click", clearFilters);
 emptyClearButton.addEventListener("click", clearFilters);
-form.addEventListener("submit", event => event.preventDefault());   // Enter must not reload the page
+form.addEventListener("submit", event => event.preventDefault());   
 
-// books.html?spec=SSE opens with Software System Engineering already selected
 const specFromUrl = new URLSearchParams(window.location.search).get("spec");
 if ([...specSelect.options].some(option => option.value === specFromUrl && specFromUrl !== "")) {
   specSelect.value = specFromUrl;
