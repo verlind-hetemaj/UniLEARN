@@ -130,7 +130,7 @@ const books = [
     short: "A guide to building dependable distributed systems.",
     detail: "Security Engineering explores the principles and practices involved in designing and building secure and dependable systems.",
     reason: "A useful reference for understanding security engineering, system protection and dependable distributed systems.",
-    image: "../images/libra/blertonqyrra.jpg"
+    image: "../images/libra/Security_Engineering.jpg"
   },
 
   {
@@ -147,7 +147,7 @@ const books = [
     short: "A guide to creating and implementing robust cybersecurity architectures.",
     detail: "This book focuses on cybersecurity architecture and the design of robust security solutions for organizations.",
     reason: "Suitable for readers interested in designing and implementing cybersecurity architectures.",
-    image: "../images/libra/blertonzuzka.jpg"
+    image: "../images/libra/Cybersecurity_Architecture.jpg"
   },
 
   {
