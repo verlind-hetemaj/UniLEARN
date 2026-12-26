@@ -14,7 +14,7 @@
 </head>
 <body>
      <header>
-            <div class="logo_spot"  onclick="backToHome()">
+            <div class="logo_spot" id="backHomeNav">
             <img src="../images/img/logo (2).png" alt="Logo" class="logo_kryesore">
             <h4>UniLEARN</h4>
             </div>
@@ -31,8 +31,8 @@
 
     <div id="btn">
             
-                <button onclick="loginDirection()" class="login">Log In</button>
-                <button onclick="signupDirection()" class="signup">Sign Up</button>
+                <button class="login" id="loginNav">Log In</button>
+                <button class="signup" id="signupNav">Sign Up</button>
     </div>
 
     

@@ -1,3 +1,16 @@
+
+const loginNav = document.getElementById("loginNav");
+const signupNav = document.getElementById("signupNav");
+const backHomeNav = document.getElementById("backHomeNav");
+
+loginNav.addEventListener("click",loginDirection);
+
+signupNav.addEventListener("click",signupDirection);
+
+backHomeNav.addEventListener("click",backToHome);
+
+
+
 function loginDirection(){
     window.location.href = "../html_pages/log_in.php";
 }
