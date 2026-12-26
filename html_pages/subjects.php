@@ -26,11 +26,11 @@
 
         <nav id="navigation">
             <ul>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="subjects.html">Subjects</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="shelf.html">My Shelf</a></li>
+                <li><a href="home.php">Home</a></li>
+                <li><a href="subjects.php">Subjects</a></li>
+                <li><a href="courses.php">Courses</a></li>
+                <li><a href="books.php">Books</a></li>
+                <li><a href="shelf.php">My Shelf</a></li>
             </ul>
         </nav>
 
@@ -114,17 +114,17 @@
 
       <div class="footer-col">
         <h4>Platform</h4>
-        <a href="home.html">Home</a>
-        <a href="courses.html">Courses</a>
-        <a href="shelf.html">My Shelf</a>
-        <a href="books.html">Books</a>
+        <a href="home.php">Home</a>
+        <a href="courses.php">Courses</a>
+        <a href="shelf.php">My Shelf</a>
+        <a href="books.php">Books</a>
       </div>
 
       <div class="footer-col">
         <h4>Support &amp; Legal</h4>
-        <a href="terms.html">FAQs</a>
-        <a href="terms.html">Support &amp; Legal</a>
-        <a href="terms.html">Contact Policy</a>
+        <a href="terms.php">FAQs</a>
+        <a href="terms.php">Support &amp; Legal</a>
+        <a href="terms.php">Contact Policy</a>
       </div>
 
       <div class="footer-col">

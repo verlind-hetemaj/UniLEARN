@@ -23,11 +23,11 @@
             </div>
         <nav id="navigation">
             <ul>
-                <li><a href="home.html">Home</a></li>
-                 <li><a href="subjects.html">Subjects</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="shelf.html">My Shelf</a></li>
+                <li><a href="home.php">Home</a></li>
+                 <li><a href="subjects.php">Subjects</a></li>
+                <li><a href="courses.php">Courses</a></li>
+                <li><a href="books.php">Books</a></li>
+                <li><a href="shelf.php">My Shelf</a></li>
             </ul>
         </nav>
 
@@ -52,14 +52,14 @@
             <h2 id="shelfHeading" class="visually-hidden">Your saved books</h2>
             <div class="shelf-bar">
                 <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
-                <a class="btn btn-light btn-small" href="books.html">Browse more books</a>
+                <a class="btn btn-light btn-small" href="books.php">Browse more books</a>
             </div>
             <div id="bookGrid" class="book-grid"></div>
 
             <div id="emptyState" class="empty-state" hidden>
                 <h3>Your shelf is empty</h3>
                 <p>You have not saved any books yet. Browse the recommended textbooks and press “Save to My Shelf” to keep them here.</p>
-                <a class="btn" href="books.html">Browse books</a>
+                <a class="btn" href="books.php">Browse books</a>
             </div>
 
             
@@ -111,17 +111,17 @@
 
       <div class="footer-col">
         <h4>Platform</h4>
-        <a href="home.html">Home</a>
-        <a href="courses.html">Courses</a>
-        <a href="shelf.html">My Shelf</a>
-        <a href="books.html">Books</a>
+        <a href="home.php">Home</a>
+        <a href="courses.php">Courses</a>
+        <a href="shelf.php">My Shelf</a>
+        <a href="books.php">Books</a>
       </div>
 
       <div class="footer-col">
         <h4>Support &amp; Legal</h4>
-        <a href="terms.html">FAQs</a>
-        <a href="terms.html">Support &amp; Legal</a>
-        <a href="terms.html">Contact Policy</a>
+        <a href="terms.php">FAQs</a>
+        <a href="terms.php">Support &amp; Legal</a>
+        <a href="terms.php">Contact Policy</a>
       </div>
 
       <div class="footer-col">

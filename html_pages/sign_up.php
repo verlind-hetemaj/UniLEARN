@@ -22,11 +22,11 @@
             </div>
         <nav id="navigation">
             <ul>
-                <li><a href="home.html">Home</a></li>
-                 <li><a href="subjects.html">Subjects</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="shelf.html">My Shelf</a></li>
+                <li><a href="home.php">Home</a></li>
+                 <li><a href="subjects.php">Subjects</a></li>
+                <li><a href="courses.php">Courses</a></li>
+                <li><a href="books.php">Books</a></li>
+                <li><a href="shelf.php">My Shelf</a></li>
             </ul>
         </nav>
 
@@ -123,14 +123,14 @@
         <div class="terms">
         <input type="checkbox" id="terms" required>
         <label for="terms">I agree to the</label>
-        <a href="terms.html" id="openTerms">Terms and Conditions</a>
+        <a href="terms.php" id="openTerms">Terms and Conditions</a>
         </div>
 
         <button type="submit" class="submit">Sign Up</button>
       </form>
 
       <div class="card-footer">
-        <p>Already have an account? <a href="../html_pages/log_in.html"><span>Login</span></a></p required>
+        <p>Already have an account? <a href="../html_pages/log_in.php"><span>Login</span></a></p required>
       </div>
     </div>
   </section>
@@ -161,7 +161,7 @@
             &times;
         </button>
 
-        <iframe src="terms.html" title="Terms and Conditions"></iframe>
+        <iframe src="terms.php" title="Terms and Conditions"></iframe>
 
     </div>
 

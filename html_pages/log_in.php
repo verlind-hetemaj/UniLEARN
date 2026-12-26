@@ -20,11 +20,11 @@
             </div>
         <nav id="navigation">
             <ul>
-                <li><a href="home.html">Home</a></li>
-                 <li><a href="subjects.html">Subjects</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="shelf.html">My Shelf</a></li>
+                <li><a href="home.php">Home</a></li>
+                 <li><a href="subjects.php">Subjects</a></li>
+                <li><a href="courses.php">Courses</a></li>
+                <li><a href="books.php">Books</a></li>
+                <li><a href="shelf.php">My Shelf</a></li>
             </ul>
         </nav>
 
@@ -72,7 +72,7 @@
     </form>
 
     <p class="register">
-      Don't have an account? <a href="../html_pages/sign_up.html">Register</a>
+      Don't have an account? <a href="../html_pages/sign_up.php">Register</a>
     </p>
   </div>
 </div>

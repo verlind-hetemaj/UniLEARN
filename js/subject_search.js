@@ -1,5 +1,5 @@
 // Array of Subject Objects
- 
+
 const subjects = [
 
     {
@@ -8,7 +8,7 @@ const subjects = [
         description: "Explore software development, programming and system architecture.",
         category: "software-engineering",
         icon: "../images/icons/software_engineer.png",
-        link: "../html_pages/courses.html?code=SSE"
+        link: "../html_pages/courses.php?code=SSE"
     },
 
     {
@@ -17,7 +17,7 @@ const subjects = [
         description: "Discover computer networks, telecommunications and communication systems.",
         category: "communication-engineering",
         icon: "../images/icons/network.png",
-        link: "../html_pages/courses.html?code=CE"
+        link: "../html_pages/courses.php?code=CE"
     },
 
     {
@@ -26,7 +26,7 @@ const subjects = [
         description: "Learn about databases, data processing and data management.",
         category: "data-engineering",
         icon: "../images/icons/data_engineering.png",
-        link: "../html_pages/courses.html?code=DE"
+        link: "../html_pages/courses.php?code=DE"
     },
 
     {
@@ -35,7 +35,7 @@ const subjects = [
         description: "Explore web development, mobile applications and programming.",
         category: "web-programming",
         icon: "../images/icons/web_develop.png",
-        link: "../html_pages/courses.html?code=WMP"
+        link: "../html_pages/courses.php?code=WMP"
         
     },
 
@@ -45,7 +45,7 @@ const subjects = [
         description: "Discover cybersecurity, network security and information protection.",
         category: "cyber",
         icon: "../images/icons/cyber-security.png",
-        link: "../html_pages/courses.html?code=CS"
+        link: "../html_pages/courses.php?code=CS"
         
 
     },
@@ -56,7 +56,7 @@ const subjects = [
         description: "Explore graphic design, digital media and multimedia technologies.",
         category: "graphics",
         icon: "../images/icons/graphic_design.png",
-        link: "../html_pages/courses.html?code=GM"
+        link: "../html_pages/courses.php?code=GM"
         
     }
 

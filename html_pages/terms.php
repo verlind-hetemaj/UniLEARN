@@ -49,7 +49,7 @@
       </div>
 
       <div class="terms-actions">
-        <a href="sign_up.html" class="button"> Back to Sign Up</a>
+        <a href="sign_up.php" class="button"> Back to Sign Up</a>
         
       </div>
     </div>
